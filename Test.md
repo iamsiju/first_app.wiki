@@ -25,7 +25,7 @@
 * [How do I transfer or share files between Photon OS and my host machine?](#q-how-do-i-transfer-or-share-files-between-photon-and-my-host-machine)
 * [Why is the ISO over 2GB, when I hear that Photon OS is a minimal container runtime?](#q-why-is-the-iso-over-2gb-when-i-hear-that-photon-os-is-a-minimal-container-runtime)
 * [After updating Kernel rpm, VM fails to boot with Secure Boot?](#q-after-updating-Kernel-rpm-VM-fails-to-boot-with-secure-boot)
-* [How to mitigate BootHole issue in Photon OS?](#q-how-to-mitigate-BootHole-issue-in-photon-os)
+* [How to mitigate BootHole issue in Photon OS?](#q-how-to-mitigate-boothole-issue-in-photon-os)
 
 ***
 
