@@ -1,3 +1,4 @@
+
 **Downloading Photon OS 4.0 Beta**
 ------------------------------
 
@@ -15,3 +16,5 @@ Photon OS 4.0 Beta Release is available now! Choose the download that’s right 
 | [Amazon AMI](https://packages.vmware.com/photon/4.0/Beta/ami/photon-ami-4.0-d98e681.tar.gz) | 229M | 33815ab93f7a6cf0fb48f491a5a1257946235db3  | e8e965c99b0988317cb4de30ed4c30f8 |
 | [Google GCE](https://packages.vmware.com/photon/4.0/Beta/gce/photon-gce-4.0-d98e681.tar.gz) | 463M | 0f65325f26f5c84052b45707f0c8d6641117aabc | de40678e8f0fa525f28769cba1587aa5 |
 | [Azure VHD](https://packages.vmware.com/photon/4.0/Beta/azure/photon-azure-4.0-d98e681.vhd.tar.gz) | 244M | dc48ea3cd15c64d51cac554bf663cd0062159c26 | d3190097950fa86e64e6fbf8051d767e |
+| [Raspberry Pi Image](https://packages.vmware.com/photon/4.0/Beta/rpi/rpi-4.0-d98e681.tar.xz) | 94M | c862a10220ab1e8b9c3dca1bdd3cd1af2b699e4b  | 8fc1dc9f40208eecbf7fc3050d294d66 |
+
